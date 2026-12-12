@@ -32,8 +32,12 @@
     "contributes": {
         "keybindings": [
             {
-                "key": "cmd+e",
+                "key": "alt+cmd+e",
                 "command": "editor.action.addSelectionToNextFindMatch"
+            },
+            {
+                "key": "alt+shift+cmd+e",
+                "command": "editor.action.addSelectionToPreviousFindMatch"
             },
             {
                 "key": "cmd+shift+j",
